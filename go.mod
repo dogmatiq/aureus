@@ -5,6 +5,6 @@ go 1.26.0
 require (
 	github.com/dogmatiq/jumble v0.1.0
 	github.com/yuin/goldmark v1.8.7
-	golang.org/x/net v0.63.0
-	golang.org/x/tools v0.53.0
+	golang.org/x/net v0.65.0
+	golang.org/x/tools v0.54.0
 )
